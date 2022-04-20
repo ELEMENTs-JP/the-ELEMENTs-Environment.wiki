@@ -1,0 +1,1 @@
+The ELEMENTs framework combines a visual UI framework and a data framework with which mobile and web-based business applications can be implemented.
