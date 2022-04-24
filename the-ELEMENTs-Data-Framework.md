@@ -74,3 +74,7 @@ IDTO dto = factory.Create(input);
 The Guid is used as a unique identifier. The MasterGUID identifies the principal. The 'Value' property is the string you want to insert into the database. The 'AppType' defines a string that tells which application it is. It is a so called application identifier. The 'ItemType' says what kind of record it is. ItemTypes can be e.g. 'Customer', 'Product', etc.
 
 ![Add_Item_Image](https://raw.githubusercontent.com/ELEMENTs-JP/the-ELEMENTs-Environment/master/ELEMENTs.Environment/Screenshots/AddItem.png)
+
+The AddItem Control implements uses the AddItemRepository via the interface IAddItemRepository. This makes the implementation transparent and allows you to do different implementations.
+
+> ELEMENTS.Controls.Collection.AddItemrazor
