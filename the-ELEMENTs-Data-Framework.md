@@ -26,4 +26,17 @@ IFactory factory = new SQLiteFactory();
 ```
 From now on, you basically have access to the entire database functionality. Of course, in the next steps you still need to use the master GUID and specify an optional location for the database file.
 
-3.) 
+3.) Set the database path
+SQLite is a file-based database. For this you have to set the database path. If you do not set a database path, the database will be stored relatively in the application directory. 
+```
+factory.SetDatabasePath();
+```
+
+With the method: 'SetDatabasePath()' you combine the relative file path with the file name and provide an absolute path storage.
+
+```
+    public void SetDatabasePath()
+        {
+            SQLiteContext.FullFilePath = SQLiteContext.FullDirectory + SQLiteContext.DbFileName;
+        }
+```
