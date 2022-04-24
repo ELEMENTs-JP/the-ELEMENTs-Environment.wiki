@@ -44,6 +44,8 @@ You can also set the individual paths manually in the context class beforehand.
 ## Database Manager
 To manage or use the database functionalities you can use the ISQLiteService interface, which you have to integrate in the "StartUp.cs" as a central service. The control "DatabaseManager" shows you how to implement the interface.
 
+> ELEMENTS.Controls.Database.DatabaseManager.razor
+
 ![Database_Management](https://raw.githubusercontent.com/ELEMENTs-JP/the-ELEMENTs-Environment/master/ELEMENTs.Environment/Screenshots/DatabaseMngt.png)
 
 ### Startup.cs Implementation
