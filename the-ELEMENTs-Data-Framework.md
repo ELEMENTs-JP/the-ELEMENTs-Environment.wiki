@@ -24,3 +24,6 @@ Since this is a factory approach, you should instantiate the SQLiteFactory with 
 ```
 IFactory factory = new SQLiteFactory();
 ```
+From now on, you basically have access to the entire database functionality. Of course, in the next steps you still need to use the master GUID and specify an optional location for the database file.
+
+3.) 
