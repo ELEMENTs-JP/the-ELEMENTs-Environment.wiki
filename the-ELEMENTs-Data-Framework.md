@@ -18,3 +18,9 @@ This GUID is used to assign all records to a so-called principal, a master, i.e.
 ```
 Guid masterGUID = new Guid("D6E81B59-9228-497E-A286-5633AAFC1F15");
 ```
+
+2.) Instantiate the factory with the IFactory interface
+Since this is a factory approach, you should instantiate the SQLiteFactory with the IFactory interface.
+```
+IFactory factory = new SQLiteFactory();
+```
