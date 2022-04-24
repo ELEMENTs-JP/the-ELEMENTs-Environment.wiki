@@ -1,4 +1,4 @@
-## ELEMENTs GO - the integrated data framework
+## the integrated data framework
 The framework additionally contains an integrated data framework with which database applications can be developed in a fast way.
 
 ![ELEMENTS GO Data Framework](https://raw.githubusercontent.com/ELEMENTs-JP/the-ELEMENTs-Environment/master/ELEMENTs.Environment/Screenshots/ELEMENTS_GO.png)
