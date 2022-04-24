@@ -7,4 +7,14 @@ The framework additionally contains an integrated data framework with which data
 
 > Nuget Command: ```Install-Package ELEMENTS.GO.SQLite```
 
+## How does the database framework work?
+The ELEMENTs GO database framework is based on the .NET Core Entity Framework version 5, implementing a factory and a set of factory methods. In this sample implementation SQLite was used because SQLite does not require a separate database server and therefore the implementation can be illustrated very easily. 
+
 ## How to create a database
+To be able to create a database with the current implementation you only have to consider the following points:
+
+1.) Define a master GUID
+This GUID is used to assign all records to a so-called principal, a master, i.e. a global owner. Each record is marked with this GUID. 
+```
+Guid masterGUID = new Guid("D6E81B59-9228-497E-A286-5633AAFC1F15");
+```
