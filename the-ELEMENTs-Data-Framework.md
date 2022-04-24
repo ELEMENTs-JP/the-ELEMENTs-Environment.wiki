@@ -6,3 +6,5 @@ The framework additionally contains an integrated data framework with which data
 [ELEMENTs GO Data Framework on nuget](https://www.nuget.org/packages/ELEMENTS.GO.SQLite/)
 
 > Nuget Command: ```Install-Package ELEMENTS.GO.SQLite```
+
+## How to create a database
