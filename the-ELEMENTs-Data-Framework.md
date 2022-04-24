@@ -72,3 +72,5 @@ IInputDTO input = InputDTO.CreateTemplate(itemGUID, Value, MasterGUID, AppType, 
 IDTO dto = factory.Create(input);
 ```
 The Guid is used as a unique identifier. The MasterGUID identifies the principal. The 'Value' property is the string you want to insert into the database. The 'AppType' defines a string that tells which application it is. It is a so called application identifier. The 'ItemType' says what kind of record it is. ItemTypes can be e.g. 'Customer', 'Product', etc.
+
+![Add_Item_Image](https://raw.githubusercontent.com/ELEMENTs-JP/the-ELEMENTs-Environment/master/ELEMENTs.Environment/Screenshots/AddItem.png)
