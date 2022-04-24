@@ -35,8 +35,9 @@ factory.SetDatabasePath();
 With the method: 'SetDatabasePath()' you combine the relative file path with the file name and provide an absolute path storage.
 
 ```
-    public void SetDatabasePath()
-        {
-            SQLiteContext.FullFilePath = SQLiteContext.FullDirectory + SQLiteContext.DbFileName;
-        }
+public void SetDatabasePath()
+{
+    SQLiteContext.FullFilePath = SQLiteContext.FullDirectory + SQLiteContext.DbFileName;
+}
 ```
+You can also set the individual paths manually in the context class beforehand.
