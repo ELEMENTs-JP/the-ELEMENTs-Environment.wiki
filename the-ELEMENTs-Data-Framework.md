@@ -44,7 +44,7 @@ You can also set the individual paths manually in the context class beforehand.
 4.) Create the database
 With the method: 'factory.CreateDatabase()' you will create the database.
 ```
-status = factory.CreateDatabase();
+IFactoryStatus status = factory.CreateDatabase();
 ```
 
 ## Database Manager
