@@ -62,3 +62,13 @@ public void ConfigureServices(IServiceCollection services)
      services.AddSingleton<ISQLiteService, SQLiteService>();
 }
 ```
+
+## How to add an item to the database
+To add a dataset to the ELEMENTs GO framework, you should use a repository. If you have set the database path and created the database before, e.g. in Startup.cs or via a configuration routine, then you can easily create a record with the following code.
+
+```
+Guid itemGUID = Guid.NewGuid();
+IInputDTO input = InputDTO.CreateTemplate(itemGUID, Value, MasterGUID, AppType, ItemType);
+IDTO dto = factory.Create(input);
+```
+The Guid is used as a unique identifier. The MasterGUID identifies the principal. The 'Value' property is the string you want to insert into the database. The 'AppType' defines a string that tells which application it is. It is a so called application identifier. The 'ItemType' says what kind of record it is. ItemTypes can be e.g. 'Customer', 'Product', etc.
